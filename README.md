@@ -53,10 +53,10 @@ python3 evaluate.py --mode improved
 
 ## Requirements
 
-· Python 3.10+
-· TensorFlow 
-· Matplotlib
-· NumPy
+* Python 3.10+
+* TensorFlow 
+* Matplotlib
+* NumPy
 
 ## References
 
