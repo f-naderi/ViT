@@ -60,9 +60,9 @@ python3 evaluate.py --mode improved
 
 ## References
 
-· Dosovitskiy, A., et al. (2020). An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. ICLR 2021.
-· Lee, S. H., et al. (2021). Vision Transformer for Small-Size Datasets. arXiv:2112.13492.
-· Xiao, H., et al. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. arXiv:1708.07747.
+* Dosovitskiy, A., et al. (2020). An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. ICLR 2021.
+* Lee, S. H., et al. (2021). Vision Transformer for Small-Size Datasets. arXiv:2112.13492.
+* Xiao, H., et al. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. arXiv:1708.07747.
 
 ---
 
