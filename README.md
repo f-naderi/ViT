@@ -57,6 +57,7 @@ python3 evaluate.py --mode improved
 * TensorFlow 
 * Matplotlib
 * NumPy
+* Jupyter Notebook
 
 ## References
 
