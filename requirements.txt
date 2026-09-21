@@ -1,4 +1,5 @@
-matplotlib
-numpy
-requests
 tensorflow
+numpy
+matplotlib
+requests
+ipython

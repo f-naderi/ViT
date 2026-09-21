@@ -12,12 +12,16 @@ A deep learning project on small dataset using a Vision Transformer built with T
 ## Project Structure
 
 ViT/
-├── model.py            # Model architecture (ViT)
-├── utils.py            # visualization helpers, data loading
-├── train.py            # Training script with CLI arguments
-├── evaluate.py         # Evaluation 
-├── vit.ipynb           # Interactive Jupyter notebook
-└── requirements.txt    # Python dependencies
+├── model/                    # Saved model checkpoints (.keras)
+├── images/                   # Output figures (training curves, predictions)
+├── fashion_mnist_data/       # Fashion-MNIST dataset
+├── model.py                  # ViT and SL-ViT architectures
+├── utils.py                  # Data loading, visualization, augmentation helpers
+├── train.py                  # Training script with CLI arguments
+├── evaluate.py               # Evaluation on the test set 
+├── vit.ipynb                 # Interactive Jupyter notebook
+└── requirements.txt          # Python dependencies
+
 
 ## Installation
 
@@ -57,6 +61,8 @@ python3 evaluate.py --mode improved
 * TensorFlow 
 * Matplotlib
 * NumPy
+* Requests
+* IPython
 * Jupyter Notebook
 
 ## References
@@ -65,10 +71,5 @@ python3 evaluate.py --mode improved
 * Lee, S. H., et al. (2021). Vision Transformer for Small-Size Datasets. arXiv:2112.13492.
 * Xiao, H., et al. (2017). Fashion-MNIST: a Novel Image Dataset for Benchmarking Machine Learning Algorithms. arXiv:1708.07747.
 
----
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ```
